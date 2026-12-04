@@ -1,0 +1,124 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-width: 100vw;
+    min-height:100vh;
+    font-family: 'Poppins', 'Roboto', sans-serif;
+    background-image: linear-gradient(to bottom right,
+     rgb(66, 66, 133),
+     rgb(26, 26, 80),
+     rgb(10, 10, 48),
+     rgb(0, 0, 0));
+     margin: 30px auto;
+}
+
+h2{
+    text-align: center;
+    color: white;
+}
+
+.timecount{
+    text-align:center;
+    color: skyblue;
+    display: flex; 
+    justify-content: center;
+    font-size: 50px;
+    margin: 50px auto;
+    padding: 20px auto;
+}
+
+.time{
+    padding: 0 15px;
+}
+
+.timecount p{
+    font-size: 12px;
+    color: white;
+}
+
+.dateandtime{
+text-align: center;
+color: white;
+font-size: 20px;
+display: flex; justify-content: center;
+align-items: center;
+}
+
+.dateandtime p{
+    padding: 0 20px 0 10px;
+}
+
+.dateandtime i{
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    color: skyblue
+}
+
+.date, 
+.tim{
+    display: flex;
+    align-items: center;
+}
+
+.main p{
+    text-align: center;
+    color: white;
+    font-size: 15px;
+}
+
+button{
+    text-align: center;
+    background-image: linear-gradient(to bottom right, 
+    rgb(33, 31, 165),
+    rgb(141, 64, 228));
+    padding: 5px 5px;
+    border-radius: 10px;
+    margin: 20px auto;
+}
+
+.reminder{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 30px auto;
+}
+
+.footer p{
+    text-align: center;
+    color: white;
+    font-size: 20px;
+}
+
+.google, 
+.apple,
+.outlook{
+    text-align: center;
+    border: 1px solid white;
+    width: fit-content;
+    padding: 10px 20px ;
+    margin: 0 20px;
+    border-radius: 10px;
+}
+
+.addicon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 40px auto;
+    padding: 0 20px ;
+}
+
+.addicon i{
+    font-size: 20px;
+    color: white;
+}
+
+.addicon p{
+    color: white;
+    font-size: 16px;
+}
